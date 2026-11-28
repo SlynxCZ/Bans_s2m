@@ -1,1 +1,2 @@
 # One line per release: append what changed and the CI cuts the next tag.
+First release: bans by SteamID and IP with durations and reasons in SQLite or MySQL, checked on connect, with sm_ban, sm_banip, sm_addban, sm_unban and sm_baninfo.
