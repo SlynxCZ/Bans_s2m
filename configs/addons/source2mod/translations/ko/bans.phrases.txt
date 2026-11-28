@@ -1,0 +1,104 @@
+// Bans_s2m: Korean phrases (ko). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ko"		"[밴]"
+	}
+	"Anonymous Admin"
+	{
+		"ko"		"ADMIN"
+	}
+	"See Console"
+	{
+		"ko"		"콘솔에서 출력을 확인하세요."
+	}
+	"Banned Reason"
+	{
+		"ko"		"이 서버에서 밴되었습니다 ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"ko"		"이 서버에서 밴되었습니다 ({1})."
+	}
+	"Permanently"
+	{
+		"ko"		"영구"
+	}
+	"For Duration"
+	{
+		"ko"		"{1} 동안"
+	}
+	"Activity Banned"
+	{
+		"ko"		"{1}님이 {2}님을 {3} 밴했습니다."
+	}
+	"Activity Banned Reason"
+	{
+		"ko"		"{1}님이 {2}님을 {3} 밴했습니다 ({4})."
+	}
+	"Ban Usage"
+	{
+		"ko"		"사용법: sm_ban <대상> <시간> [사유] -- 시간은 분 단위, 또는 30m / 2h / 1d / 1w, 0은 영구"
+	}
+	"BanIp Usage"
+	{
+		"ko"		"사용법: sm_banip <대상|ip> <시간> [사유]"
+	}
+	"AddBan Usage"
+	{
+		"ko"		"사용법: sm_addban <steamid> <시간> [사유]"
+	}
+	"Unban Usage"
+	{
+		"ko"		"사용법: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"ko"		"사용법: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"ko"		"\"{1}\"은(는) 올바른 시간이 아닙니다: 분 단위, 또는 30m / 2h / 1d / 1w, 0은 영구입니다."
+	}
+	"No Permanent"
+	{
+		"ko"		"영구 밴에는 admin.ban.permanent 권한이 필요합니다."
+	}
+	"Bad SteamID"
+	{
+		"ko"		"\"{1}\"은(는) SteamID가 아닙니다."
+	}
+	"Bad Key"
+	{
+		"ko"		"\"{1}\"은(는) SteamID도 IP 주소도 아닙니다."
+	}
+	"No SteamID Yet"
+	{
+		"ko"		"이 플레이어는 아직 SteamID가 없습니다 (접속 중). 잠시 후 다시 시도하거나 sm_banip을 사용하세요."
+	}
+	"No Address"
+	{
+		"ko"		"이 플레이어에게는 밴할 주소가 없습니다."
+	}
+	"Database Not Ready"
+	{
+		"ko"		"밴 데이터베이스가 연결되지 않았습니다 (서버 로그 참고)."
+	}
+	"Query Failed"
+	{
+		"ko"		"데이터베이스 쿼리가 실패했습니다 (서버 로그 참고)."
+	}
+	"Not Banned"
+	{
+		"ko"		"{1}에게 활성 밴이 없습니다."
+	}
+	"Unbanned"
+	{
+		"ko"		"{1}의 밴이 해제되었습니다 (밴 {2}건 해제)."
+	}
+	"No History"
+	{
+		"ko"		"{1}의 밴 기록이 없습니다."
+	}
+}

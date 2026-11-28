@@ -1,0 +1,104 @@
+// Bans_s2m: Turkish phrases (tr). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"tr"		"[Ban]"
+	}
+	"Anonymous Admin"
+	{
+		"tr"		"ADMIN"
+	}
+	"See Console"
+	{
+		"tr"		"Çıktı için konsoluna bak."
+	}
+	"Banned Reason"
+	{
+		"tr"		"Bu sunucudan yasaklandın ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"tr"		"Bu sunucudan yasaklandın ({1})."
+	}
+	"Permanently"
+	{
+		"tr"		"kalıcı olarak"
+	}
+	"For Duration"
+	{
+		"tr"		"{1} süreyle"
+	}
+	"Activity Banned"
+	{
+		"tr"		"{2}, {1} tarafından {3} yasaklandı."
+	}
+	"Activity Banned Reason"
+	{
+		"tr"		"{2}, {1} tarafından {3} yasaklandı ({4})."
+	}
+	"Ban Usage"
+	{
+		"tr"		"Kullanım: sm_ban <hedef> <süre> [sebep] -- süre dakika olarak veya 30m / 2h / 1d / 1w, kalıcı için 0"
+	}
+	"BanIp Usage"
+	{
+		"tr"		"Kullanım: sm_banip <hedef|ip> <süre> [sebep]"
+	}
+	"AddBan Usage"
+	{
+		"tr"		"Kullanım: sm_addban <steamid> <süre> [sebep]"
+	}
+	"Unban Usage"
+	{
+		"tr"		"Kullanım: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"tr"		"Kullanım: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"tr"		"\"{1}\" bir süre değil: dakika veya 30m / 2h / 1d / 1w, kalıcı için 0."
+	}
+	"No Permanent"
+	{
+		"tr"		"Kalıcı yasak için admin.ban.permanent yetkisi gerekir."
+	}
+	"Bad SteamID"
+	{
+		"tr"		"\"{1}\" bir SteamID değil."
+	}
+	"Bad Key"
+	{
+		"tr"		"\"{1}\" ne SteamID ne de IP adresi."
+	}
+	"No SteamID Yet"
+	{
+		"tr"		"Oyuncunun henüz SteamID'si yok (hâlâ bağlanıyor); biraz sonra tekrar dene veya sm_banip kullan."
+	}
+	"No Address"
+	{
+		"tr"		"Oyuncunun yasaklanacak bir adresi yok."
+	}
+	"Database Not Ready"
+	{
+		"tr"		"Yasak veritabanı bağlı değil (sunucu günlüğüne bak)."
+	}
+	"Query Failed"
+	{
+		"tr"		"Veritabanı sorgusu başarısız oldu (sunucu günlüğüne bak)."
+	}
+	"Not Banned"
+	{
+		"tr"		"{1} için aktif yasak yok."
+	}
+	"Unbanned"
+	{
+		"tr"		"{1} için yasak kaldırıldı (kaldırılan yasak: {2})."
+	}
+	"No History"
+	{
+		"tr"		"{1} için kayıtlı yasak yok."
+	}
+}

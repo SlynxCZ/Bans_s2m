@@ -1,0 +1,104 @@
+// Bans_s2m: Polish phrases (pl). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"pl"		"[Bany]"
+	}
+	"Anonymous Admin"
+	{
+		"pl"		"ADMIN"
+	}
+	"See Console"
+	{
+		"pl"		"Wynik znajdziesz w konsoli."
+	}
+	"Banned Reason"
+	{
+		"pl"		"Masz bana na tym serwerze ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"pl"		"Masz bana na tym serwerze ({1})."
+	}
+	"Permanently"
+	{
+		"pl"		"na zawsze"
+	}
+	"For Duration"
+	{
+		"pl"		"na {1}"
+	}
+	"Activity Banned"
+	{
+		"pl"		"{1} zbanował {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"pl"		"{1} zbanował {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"pl"		"Użycie: sm_ban <cel> <czas> [powód] -- czas w minutach, albo 30m / 2h / 1d / 1w, 0 na zawsze"
+	}
+	"BanIp Usage"
+	{
+		"pl"		"Użycie: sm_banip <cel|ip> <czas> [powód]"
+	}
+	"AddBan Usage"
+	{
+		"pl"		"Użycie: sm_addban <steamid> <czas> [powód]"
+	}
+	"Unban Usage"
+	{
+		"pl"		"Użycie: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"pl"		"Użycie: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"pl"		"\"{1}\" to nie czas: minuty, albo 30m / 2h / 1d / 1w, 0 na zawsze."
+	}
+	"No Permanent"
+	{
+		"pl"		"Ban na zawsze wymaga uprawnienia admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"pl"		"\"{1}\" to nie SteamID."
+	}
+	"Bad Key"
+	{
+		"pl"		"\"{1}\" to ani SteamID, ani adres IP."
+	}
+	"No SteamID Yet"
+	{
+		"pl"		"Gracz nie ma jeszcze SteamID (wciąż się łączy); spróbuj za chwilę albo użyj sm_banip."
+	}
+	"No Address"
+	{
+		"pl"		"Gracz nie ma adresu, który można zbanować."
+	}
+	"Database Not Ready"
+	{
+		"pl"		"Baza banów nie jest połączona (zobacz log serwera)."
+	}
+	"Query Failed"
+	{
+		"pl"		"Zapytanie do bazy danych nie powiodło się (zobacz log serwera)."
+	}
+	"Not Banned"
+	{
+		"pl"		"{1} nie ma aktywnego bana."
+	}
+	"Unbanned"
+	{
+		"pl"		"{1} został odbanowany (zdjęte bany: {2})."
+	}
+	"No History"
+	{
+		"pl"		"{1} nie ma żadnych banów w historii."
+	}
+}

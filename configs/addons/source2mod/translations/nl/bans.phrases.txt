@@ -1,0 +1,104 @@
+// Bans_s2m: Dutch phrases (nl). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"nl"		"[Bans]"
+	}
+	"Anonymous Admin"
+	{
+		"nl"		"ADMIN"
+	}
+	"See Console"
+	{
+		"nl"		"Bekijk de uitvoer in je console."
+	}
+	"Banned Reason"
+	{
+		"nl"		"Je bent verbannen van deze server ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"nl"		"Je bent verbannen van deze server ({1})."
+	}
+	"Permanently"
+	{
+		"nl"		"permanent"
+	}
+	"For Duration"
+	{
+		"nl"		"voor {1}"
+	}
+	"Activity Banned"
+	{
+		"nl"		"{1} heeft {2} {3} verbannen."
+	}
+	"Activity Banned Reason"
+	{
+		"nl"		"{1} heeft {2} {3} verbannen ({4})."
+	}
+	"Ban Usage"
+	{
+		"nl"		"Gebruik: sm_ban <doel> <tijd> [reden] -- tijd in minuten, of 30m / 2h / 1d / 1w, 0 voor permanent"
+	}
+	"BanIp Usage"
+	{
+		"nl"		"Gebruik: sm_banip <doel|ip> <tijd> [reden]"
+	}
+	"AddBan Usage"
+	{
+		"nl"		"Gebruik: sm_addban <steamid> <tijd> [reden]"
+	}
+	"Unban Usage"
+	{
+		"nl"		"Gebruik: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"nl"		"Gebruik: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"nl"		"\"{1}\" is geen tijd: minuten, of 30m / 2h / 1d / 1w, 0 voor permanent."
+	}
+	"No Permanent"
+	{
+		"nl"		"Een permanente ban vereist de permissie admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"nl"		"\"{1}\" is geen SteamID."
+	}
+	"Bad Key"
+	{
+		"nl"		"\"{1}\" is geen SteamID en ook geen IP-adres."
+	}
+	"No SteamID Yet"
+	{
+		"nl"		"De speler heeft nog geen SteamID (nog aan het verbinden); probeer het zo opnieuw, of gebruik sm_banip."
+	}
+	"No Address"
+	{
+		"nl"		"De speler heeft geen adres om te bannen."
+	}
+	"Database Not Ready"
+	{
+		"nl"		"De bandatabase is niet verbonden (zie de serverlog)."
+	}
+	"Query Failed"
+	{
+		"nl"		"De databasequery is mislukt (zie de serverlog)."
+	}
+	"Not Banned"
+	{
+		"nl"		"{1} heeft geen actieve ban."
+	}
+	"Unbanned"
+	{
+		"nl"		"{1} is niet langer verbannen (opgeheven bans: {2})."
+	}
+	"No History"
+	{
+		"nl"		"Geen bans van {1} geregistreerd."
+	}
+}

@@ -1,0 +1,104 @@
+// Bans_s2m: Hungarian phrases (hu). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"hu"		"[Kitiltások]"
+	}
+	"Anonymous Admin"
+	{
+		"hu"		"ADMIN"
+	}
+	"See Console"
+	{
+		"hu"		"A kimenet a konzolban látható."
+	}
+	"Banned Reason"
+	{
+		"hu"		"Ki vagy tiltva erről a szerverről ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"hu"		"Ki vagy tiltva erről a szerverről ({1})."
+	}
+	"Permanently"
+	{
+		"hu"		"véglegesen"
+	}
+	"For Duration"
+	{
+		"hu"		"{1} időtartamra"
+	}
+	"Activity Banned"
+	{
+		"hu"		"{1} {3} kitiltotta: {2}."
+	}
+	"Activity Banned Reason"
+	{
+		"hu"		"{1} {3} kitiltotta: {2} ({4})."
+	}
+	"Ban Usage"
+	{
+		"hu"		"Használat: sm_ban <célpont> <idő> [indok] -- idő percben, vagy 30m / 2h / 1d / 1w, 0 = végleges"
+	}
+	"BanIp Usage"
+	{
+		"hu"		"Használat: sm_banip <célpont|ip> <idő> [indok]"
+	}
+	"AddBan Usage"
+	{
+		"hu"		"Használat: sm_addban <steamid> <idő> [indok]"
+	}
+	"Unban Usage"
+	{
+		"hu"		"Használat: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"hu"		"Használat: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"hu"		"\"{1}\" nem időtartam: percek, vagy 30m / 2h / 1d / 1w, 0 = végleges."
+	}
+	"No Permanent"
+	{
+		"hu"		"A végleges kitiltáshoz admin.ban.permanent jogosultság kell."
+	}
+	"Bad SteamID"
+	{
+		"hu"		"\"{1}\" nem SteamID."
+	}
+	"Bad Key"
+	{
+		"hu"		"\"{1}\" nem SteamID és nem is IP-cím."
+	}
+	"No SteamID Yet"
+	{
+		"hu"		"A játékosnak még nincs SteamID-ja (még csatlakozik); próbáld újra egy pillanat múlva, vagy használd: sm_banip."
+	}
+	"No Address"
+	{
+		"hu"		"A játékosnak nincs kitiltható címe."
+	}
+	"Database Not Ready"
+	{
+		"hu"		"A kitiltási adatbázis nincs csatlakoztatva (lásd a szerver naplóját)."
+	}
+	"Query Failed"
+	{
+		"hu"		"Az adatbázis-lekérdezés sikertelen (lásd a szerver naplóját)."
+	}
+	"Not Banned"
+	{
+		"hu"		"{1}: nincs aktív kitiltás."
+	}
+	"Unbanned"
+	{
+		"hu"		"{1} kitiltása feloldva (feloldott kitiltások: {2})."
+	}
+	"No History"
+	{
+		"hu"		"{1}: nincs nyilvántartott kitiltás."
+	}
+}

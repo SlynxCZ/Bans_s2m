@@ -1,0 +1,104 @@
+// Bans_s2m: Russian phrases (ru). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ru"		"[Баны]"
+	}
+	"Anonymous Admin"
+	{
+		"ru"		"ADMIN"
+	}
+	"See Console"
+	{
+		"ru"		"Результат смотри в консоли."
+	}
+	"Banned Reason"
+	{
+		"ru"		"Ты забанен на этом сервере ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"ru"		"Ты забанен на этом сервере ({1})."
+	}
+	"Permanently"
+	{
+		"ru"		"навсегда"
+	}
+	"For Duration"
+	{
+		"ru"		"на {1}"
+	}
+	"Activity Banned"
+	{
+		"ru"		"{1} забанил {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"ru"		"{1} забанил {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"ru"		"Использование: sm_ban <цель> <время> [причина] -- время в минутах, или 30m / 2h / 1d / 1w, 0 навсегда"
+	}
+	"BanIp Usage"
+	{
+		"ru"		"Использование: sm_banip <цель|ip> <время> [причина]"
+	}
+	"AddBan Usage"
+	{
+		"ru"		"Использование: sm_addban <steamid> <время> [причина]"
+	}
+	"Unban Usage"
+	{
+		"ru"		"Использование: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"ru"		"Использование: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"ru"		"\"{1}\" — это не время: минуты, или 30m / 2h / 1d / 1w, 0 навсегда."
+	}
+	"No Permanent"
+	{
+		"ru"		"Для бана навсегда нужно право admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"ru"		"\"{1}\" — это не SteamID."
+	}
+	"Bad Key"
+	{
+		"ru"		"\"{1}\" — это не SteamID и не IP-адрес."
+	}
+	"No SteamID Yet"
+	{
+		"ru"		"У игрока ещё нет SteamID (он подключается); попробуй чуть позже или используй sm_banip."
+	}
+	"No Address"
+	{
+		"ru"		"У игрока нет адреса для бана."
+	}
+	"Database Not Ready"
+	{
+		"ru"		"База банов не подключена (см. лог сервера)."
+	}
+	"Query Failed"
+	{
+		"ru"		"Запрос к базе данных не удался (см. лог сервера)."
+	}
+	"Not Banned"
+	{
+		"ru"		"У {1} нет активного бана."
+	}
+	"Unbanned"
+	{
+		"ru"		"{1} разбанен (снято банов: {2})."
+	}
+	"No History"
+	{
+		"ru"		"У {1} нет банов в записях."
+	}
+}

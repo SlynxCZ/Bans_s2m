@@ -1,0 +1,104 @@
+// Bans_s2m: German phrases (de). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"de"		"[Bans]"
+	}
+	"Anonymous Admin"
+	{
+		"de"		"ADMIN"
+	}
+	"See Console"
+	{
+		"de"		"Die Ausgabe steht in deiner Konsole."
+	}
+	"Banned Reason"
+	{
+		"de"		"Du bist auf diesem Server gebannt ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"de"		"Du bist auf diesem Server gebannt ({1})."
+	}
+	"Permanently"
+	{
+		"de"		"permanent"
+	}
+	"For Duration"
+	{
+		"de"		"für {1}"
+	}
+	"Activity Banned"
+	{
+		"de"		"{1} hat {2} {3} gebannt."
+	}
+	"Activity Banned Reason"
+	{
+		"de"		"{1} hat {2} {3} gebannt ({4})."
+	}
+	"Ban Usage"
+	{
+		"de"		"Verwendung: sm_ban <Ziel> <Zeit> [Grund] -- Zeit in Minuten, oder 30m / 2h / 1d / 1w, 0 für permanent"
+	}
+	"BanIp Usage"
+	{
+		"de"		"Verwendung: sm_banip <Ziel|ip> <Zeit> [Grund]"
+	}
+	"AddBan Usage"
+	{
+		"de"		"Verwendung: sm_addban <steamid> <Zeit> [Grund]"
+	}
+	"Unban Usage"
+	{
+		"de"		"Verwendung: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"de"		"Verwendung: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"de"		"\"{1}\" ist keine Zeit: Minuten, oder 30m / 2h / 1d / 1w, 0 für permanent."
+	}
+	"No Permanent"
+	{
+		"de"		"Ein permanenter Bann braucht die Berechtigung admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"de"		"\"{1}\" ist keine SteamID."
+	}
+	"Bad Key"
+	{
+		"de"		"\"{1}\" ist weder eine SteamID noch eine IP-Adresse."
+	}
+	"No SteamID Yet"
+	{
+		"de"		"Der Spieler hat noch keine SteamID (verbindet sich noch); versuch es gleich nochmal oder nutze sm_banip."
+	}
+	"No Address"
+	{
+		"de"		"Der Spieler hat keine Adresse, die gebannt werden kann."
+	}
+	"Database Not Ready"
+	{
+		"de"		"Die Bann-Datenbank ist nicht verbunden (siehe Server-Log)."
+	}
+	"Query Failed"
+	{
+		"de"		"Die Datenbankabfrage ist fehlgeschlagen (siehe Server-Log)."
+	}
+	"Not Banned"
+	{
+		"de"		"{1} hat keinen aktiven Bann."
+	}
+	"Unbanned"
+	{
+		"de"		"{1} ist entbannt (aufgehobene Banns: {2})."
+	}
+	"No History"
+	{
+		"de"		"Keine Banns von {1} verzeichnet."
+	}
+}

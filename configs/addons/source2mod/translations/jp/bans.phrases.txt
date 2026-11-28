@@ -1,0 +1,104 @@
+// Bans_s2m: Japanese phrases (jp). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"jp"		"[BAN]"
+	}
+	"Anonymous Admin"
+	{
+		"jp"		"ADMIN"
+	}
+	"See Console"
+	{
+		"jp"		"出力はコンソールを確認してください。"
+	}
+	"Banned Reason"
+	{
+		"jp"		"このサーバーからBANされています（{1}）: {2}"
+	}
+	"Banned No Reason"
+	{
+		"jp"		"このサーバーからBANされています（{1}）。"
+	}
+	"Permanently"
+	{
+		"jp"		"永久"
+	}
+	"For Duration"
+	{
+		"jp"		"{1}間"
+	}
+	"Activity Banned"
+	{
+		"jp"		"{1}が{2}を{3}BANしました。"
+	}
+	"Activity Banned Reason"
+	{
+		"jp"		"{1}が{2}を{3}BANしました（{4}）。"
+	}
+	"Ban Usage"
+	{
+		"jp"		"使い方: sm_ban <対象> <時間> [理由] -- 時間は分単位、または 30m / 2h / 1d / 1w、0 で永久"
+	}
+	"BanIp Usage"
+	{
+		"jp"		"使い方: sm_banip <対象|ip> <時間> [理由]"
+	}
+	"AddBan Usage"
+	{
+		"jp"		"使い方: sm_addban <steamid> <時間> [理由]"
+	}
+	"Unban Usage"
+	{
+		"jp"		"使い方: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"jp"		"使い方: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"jp"		"\"{1}\"は時間ではありません: 分、または 30m / 2h / 1d / 1w、0 で永久です。"
+	}
+	"No Permanent"
+	{
+		"jp"		"永久BANには admin.ban.permanent 権限が必要です。"
+	}
+	"Bad SteamID"
+	{
+		"jp"		"\"{1}\"はSteamIDではありません。"
+	}
+	"Bad Key"
+	{
+		"jp"		"\"{1}\"はSteamIDでもIPアドレスでもありません。"
+	}
+	"No SteamID Yet"
+	{
+		"jp"		"このプレイヤーにはまだSteamIDがありません（接続中）。少し待ってから再試行するか、sm_banipを使用してください。"
+	}
+	"No Address"
+	{
+		"jp"		"このプレイヤーにはBANできるアドレスがありません。"
+	}
+	"Database Not Ready"
+	{
+		"jp"		"BANデータベースに接続されていません（サーバーログを確認してください）。"
+	}
+	"Query Failed"
+	{
+		"jp"		"データベースクエリに失敗しました（サーバーログを確認してください）。"
+	}
+	"Not Banned"
+	{
+		"jp"		"{1}に有効なBANはありません。"
+	}
+	"Unbanned"
+	{
+		"jp"		"{1}のBANを解除しました（{2}件のBANを解除）。"
+	}
+	"No History"
+	{
+		"jp"		"{1}のBAN記録はありません。"
+	}
+}

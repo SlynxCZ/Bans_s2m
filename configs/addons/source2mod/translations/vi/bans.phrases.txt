@@ -1,0 +1,104 @@
+// Bans_s2m: Vietnamese phrases (vi). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"vi"		"[Ban]"
+	}
+	"Anonymous Admin"
+	{
+		"vi"		"ADMIN"
+	}
+	"See Console"
+	{
+		"vi"		"Xem kết quả trong console của bạn."
+	}
+	"Banned Reason"
+	{
+		"vi"		"Bạn đã bị cấm khỏi server này ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"vi"		"Bạn đã bị cấm khỏi server này ({1})."
+	}
+	"Permanently"
+	{
+		"vi"		"vĩnh viễn"
+	}
+	"For Duration"
+	{
+		"vi"		"trong {1}"
+	}
+	"Activity Banned"
+	{
+		"vi"		"{1} đã ban {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"vi"		"{1} đã ban {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"vi"		"Cách dùng: sm_ban <mục tiêu> <thời gian> [lý do] -- thời gian tính bằng phút, hoặc 30m / 2h / 1d / 1w, 0 là vĩnh viễn"
+	}
+	"BanIp Usage"
+	{
+		"vi"		"Cách dùng: sm_banip <mục tiêu|ip> <thời gian> [lý do]"
+	}
+	"AddBan Usage"
+	{
+		"vi"		"Cách dùng: sm_addban <steamid> <thời gian> [lý do]"
+	}
+	"Unban Usage"
+	{
+		"vi"		"Cách dùng: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"vi"		"Cách dùng: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"vi"		"\"{1}\" không phải là thời gian: dùng số phút, hoặc 30m / 2h / 1d / 1w, 0 là vĩnh viễn."
+	}
+	"No Permanent"
+	{
+		"vi"		"Ban vĩnh viễn cần quyền admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"vi"		"\"{1}\" không phải là SteamID."
+	}
+	"Bad Key"
+	{
+		"vi"		"\"{1}\" không phải SteamID cũng không phải địa chỉ IP."
+	}
+	"No SteamID Yet"
+	{
+		"vi"		"Người chơi chưa có SteamID (đang kết nối); hãy thử lại sau giây lát, hoặc dùng sm_banip."
+	}
+	"No Address"
+	{
+		"vi"		"Người chơi không có địa chỉ để ban."
+	}
+	"Database Not Ready"
+	{
+		"vi"		"Cơ sở dữ liệu ban chưa được kết nối (xem log server)."
+	}
+	"Query Failed"
+	{
+		"vi"		"Truy vấn cơ sở dữ liệu thất bại (xem log server)."
+	}
+	"Not Banned"
+	{
+		"vi"		"{1} không có lệnh ban nào đang hiệu lực."
+	}
+	"Unbanned"
+	{
+		"vi"		"Đã gỡ ban cho {1} (gỡ {2} lệnh ban)."
+	}
+	"No History"
+	{
+		"vi"		"Không có lịch sử ban nào của {1}."
+	}
+}

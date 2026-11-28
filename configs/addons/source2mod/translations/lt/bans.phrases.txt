@@ -1,0 +1,104 @@
+// Bans_s2m: Lithuanian phrases (lt). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"lt"		"[Banai]"
+	}
+	"Anonymous Admin"
+	{
+		"lt"		"ADMIN"
+	}
+	"See Console"
+	{
+		"lt"		"Rezultatas yra tavo konsolėje."
+	}
+	"Banned Reason"
+	{
+		"lt"		"Šiame serveryje turi baną ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"lt"		"Šiame serveryje turi baną ({1})."
+	}
+	"Permanently"
+	{
+		"lt"		"visam laikui"
+	}
+	"For Duration"
+	{
+		"lt"		"{1} laikotarpiui"
+	}
+	"Activity Banned"
+	{
+		"lt"		"{1} užbanino {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"lt"		"{1} užbanino {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"lt"		"Naudojimas: sm_ban <taikinys> <laikas> [priežastis] -- laikas minutėmis arba 30m / 2h / 1d / 1w, 0 visam laikui"
+	}
+	"BanIp Usage"
+	{
+		"lt"		"Naudojimas: sm_banip <taikinys|ip> <laikas> [priežastis]"
+	}
+	"AddBan Usage"
+	{
+		"lt"		"Naudojimas: sm_addban <steamid> <laikas> [priežastis]"
+	}
+	"Unban Usage"
+	{
+		"lt"		"Naudojimas: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"lt"		"Naudojimas: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"lt"		"\"{1}\" nėra laikas: minutės arba 30m / 2h / 1d / 1w, 0 visam laikui."
+	}
+	"No Permanent"
+	{
+		"lt"		"Banui visam laikui reikia leidimo admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"lt"		"\"{1}\" nėra SteamID."
+	}
+	"Bad Key"
+	{
+		"lt"		"\"{1}\" nėra nei SteamID, nei IP adresas."
+	}
+	"No SteamID Yet"
+	{
+		"lt"		"Žaidėjas dar neturi SteamID (vis dar jungiasi); bandyk po akimirkos arba naudok sm_banip."
+	}
+	"No Address"
+	{
+		"lt"		"Žaidėjas neturi adreso, kurį būtų galima užbaninti."
+	}
+	"Database Not Ready"
+	{
+		"lt"		"Banų duomenų bazė neprijungta (žr. serverio žurnalą)."
+	}
+	"Query Failed"
+	{
+		"lt"		"Duomenų bazės užklausa nepavyko (žr. serverio žurnalą)."
+	}
+	"Not Banned"
+	{
+		"lt"		"{1} neturi aktyvaus bano."
+	}
+	"Unbanned"
+	{
+		"lt"		"{1} atbanintas (panaikinta banų: {2})."
+	}
+	"No History"
+	{
+		"lt"		"{1} neturi įrašytų banų."
+	}
+}

@@ -1,0 +1,104 @@
+// Bans_s2m: Traditional Chinese phrases (zho). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"zho"		"[封禁]"
+	}
+	"Anonymous Admin"
+	{
+		"zho"		"ADMIN"
+	}
+	"See Console"
+	{
+		"zho"		"請在主控台查看輸出。"
+	}
+	"Banned Reason"
+	{
+		"zho"		"你已被此伺服器封禁（{1}）：{2}"
+	}
+	"Banned No Reason"
+	{
+		"zho"		"你已被此伺服器封禁（{1}）。"
+	}
+	"Permanently"
+	{
+		"zho"		"永久"
+	}
+	"For Duration"
+	{
+		"zho"		"時長 {1}"
+	}
+	"Activity Banned"
+	{
+		"zho"		"{1} 封禁了 {2}（{3}）。"
+	}
+	"Activity Banned Reason"
+	{
+		"zho"		"{1} 封禁了 {2}（{3}），原因：{4}。"
+	}
+	"Ban Usage"
+	{
+		"zho"		"用法：sm_ban <目標> <時間> [原因] -- 時間以分鐘為單位，或 30m / 2h / 1d / 1w，0 為永久"
+	}
+	"BanIp Usage"
+	{
+		"zho"		"用法：sm_banip <目標|ip> <時間> [原因]"
+	}
+	"AddBan Usage"
+	{
+		"zho"		"用法：sm_addban <steamid> <時間> [原因]"
+	}
+	"Unban Usage"
+	{
+		"zho"		"用法：sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"zho"		"用法：sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"zho"		"\"{1}\" 不是有效時間：使用分鐘數，或 30m / 2h / 1d / 1w，0 為永久。"
+	}
+	"No Permanent"
+	{
+		"zho"		"永久封禁需要 admin.ban.permanent 權限。"
+	}
+	"Bad SteamID"
+	{
+		"zho"		"\"{1}\" 不是 SteamID。"
+	}
+	"Bad Key"
+	{
+		"zho"		"\"{1}\" 既不是 SteamID 也不是 IP 位址。"
+	}
+	"No SteamID Yet"
+	{
+		"zho"		"該玩家還沒有 SteamID（仍在連線中）；請稍後再試，或使用 sm_banip。"
+	}
+	"No Address"
+	{
+		"zho"		"該玩家沒有可封禁的位址。"
+	}
+	"Database Not Ready"
+	{
+		"zho"		"封禁資料庫未連線（請查看伺服器日誌）。"
+	}
+	"Query Failed"
+	{
+		"zho"		"資料庫查詢失敗（請查看伺服器日誌）。"
+	}
+	"Not Banned"
+	{
+		"zho"		"{1} 沒有生效中的封禁。"
+	}
+	"Unbanned"
+	{
+		"zho"		"{1} 已解除封禁（解除了 {2} 筆封禁）。"
+	}
+	"No History"
+	{
+		"zho"		"沒有 {1} 的封禁紀錄。"
+	}
+}

@@ -1,0 +1,104 @@
+// Bans_s2m: Slovak phrases (sk). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"sk"		"[Bany]"
+	}
+	"Anonymous Admin"
+	{
+		"sk"		"ADMIN"
+	}
+	"See Console"
+	{
+		"sk"		"Výpis je v konzole."
+	}
+	"Banned Reason"
+	{
+		"sk"		"Na tomto serveri máš ban ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"sk"		"Na tomto serveri máš ban ({1})."
+	}
+	"Permanently"
+	{
+		"sk"		"navždy"
+	}
+	"For Duration"
+	{
+		"sk"		"na {1}"
+	}
+	"Activity Banned"
+	{
+		"sk"		"{1} zabanoval {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"sk"		"{1} zabanoval {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"sk"		"Použitie: sm_ban <cieľ> <čas> [dôvod] -- čas v minútach, alebo 30m / 2h / 1d / 1w, 0 navždy"
+	}
+	"BanIp Usage"
+	{
+		"sk"		"Použitie: sm_banip <cieľ|ip> <čas> [dôvod]"
+	}
+	"AddBan Usage"
+	{
+		"sk"		"Použitie: sm_addban <steamid> <čas> [dôvod]"
+	}
+	"Unban Usage"
+	{
+		"sk"		"Použitie: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"sk"		"Použitie: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"sk"		"\"{1}\" nie je čas: minúty, alebo 30m / 2h / 1d / 1w, 0 navždy."
+	}
+	"No Permanent"
+	{
+		"sk"		"Ban navždy potrebuje oprávnenie admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"sk"		"\"{1}\" nie je SteamID."
+	}
+	"Bad Key"
+	{
+		"sk"		"\"{1}\" nie je SteamID ani IP adresa."
+	}
+	"No SteamID Yet"
+	{
+		"sk"		"Hráč ešte nemá SteamID (pripája sa); skús to o chvíľu, alebo použi sm_banip."
+	}
+	"No Address"
+	{
+		"sk"		"Hráč nemá adresu, ktorú by šlo zabanovať."
+	}
+	"Database Not Ready"
+	{
+		"sk"		"Databáza banov nie je pripojená (pozri log servera)."
+	}
+	"Query Failed"
+	{
+		"sk"		"Dotaz do databázy zlyhal (pozri log servera)."
+	}
+	"Not Banned"
+	{
+		"sk"		"{1} nemá aktívny ban."
+	}
+	"Unbanned"
+	{
+		"sk"		"{1} je odbanovaný (zrušených banov: {2})."
+	}
+	"No History"
+	{
+		"sk"		"{1} nemá žiadne bany v zázname."
+	}
+}

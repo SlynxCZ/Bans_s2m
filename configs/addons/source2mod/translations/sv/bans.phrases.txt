@@ -1,0 +1,104 @@
+// Bans_s2m: Swedish phrases (sv). The English text and the #format lines are in ../bans.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"sv"		"[Bans]"
+	}
+	"Anonymous Admin"
+	{
+		"sv"		"ADMIN"
+	}
+	"See Console"
+	{
+		"sv"		"Se resultatet i din konsol."
+	}
+	"Banned Reason"
+	{
+		"sv"		"Du är bannad från den här servern ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"sv"		"Du är bannad från den här servern ({1})."
+	}
+	"Permanently"
+	{
+		"sv"		"permanent"
+	}
+	"For Duration"
+	{
+		"sv"		"i {1}"
+	}
+	"Activity Banned"
+	{
+		"sv"		"{1} bannade {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"sv"		"{1} bannade {2} {3} ({4})."
+	}
+	"Ban Usage"
+	{
+		"sv"		"Användning: sm_ban <mål> <tid> [anledning] -- tid i minuter, eller 30m / 2h / 1d / 1w, 0 för permanent"
+	}
+	"BanIp Usage"
+	{
+		"sv"		"Användning: sm_banip <mål|ip> <tid> [anledning]"
+	}
+	"AddBan Usage"
+	{
+		"sv"		"Användning: sm_addban <steamid> <tid> [anledning]"
+	}
+	"Unban Usage"
+	{
+		"sv"		"Användning: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"sv"		"Användning: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"sv"		"\"{1}\" är ingen tid: minuter, eller 30m / 2h / 1d / 1w, 0 för permanent."
+	}
+	"No Permanent"
+	{
+		"sv"		"En permanent bannlysning kräver behörigheten admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"sv"		"\"{1}\" är inget SteamID."
+	}
+	"Bad Key"
+	{
+		"sv"		"\"{1}\" är varken ett SteamID eller en IP-adress."
+	}
+	"No SteamID Yet"
+	{
+		"sv"		"Spelaren har inget SteamID än (ansluter fortfarande); försök igen om en stund, eller använd sm_banip."
+	}
+	"No Address"
+	{
+		"sv"		"Spelaren har ingen adress att banna."
+	}
+	"Database Not Ready"
+	{
+		"sv"		"Ban-databasen är inte ansluten (se serverloggen)."
+	}
+	"Query Failed"
+	{
+		"sv"		"Databasfrågan misslyckades (se serverloggen)."
+	}
+	"Not Banned"
+	{
+		"sv"		"{1} har ingen aktiv bannlysning."
+	}
+	"Unbanned"
+	{
+		"sv"		"{1} är inte längre bannad (hävda bannlysningar: {2})."
+	}
+	"No History"
+	{
+		"sv"		"Inga registrerade bannlysningar för {1}."
+	}
+}
