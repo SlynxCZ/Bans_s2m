@@ -22,19 +22,19 @@ On the first start Source2Mod writes `addons/source2mod/configs/bans/config.json
 
 ## Commands
 
-Each is `sm_<name>` on the console, as in SourceMod, and `!<name>` / `/<name>` in chat (`ban`, `addban`, `unban` and `baninfo` also without the prefix on the console).
+Each command is its name on the console and `!<name>` / `/<name>` in chat. The engine already has `banip`, so on the console that one is `sm_banip`; in chat it is `!banip` all the same (Source2Mod v1.0.70 or newer, which takes a chat command without its `sm_` prefix; an older core wants `!sm_banip`).
 
 | Command | | Permission |
 |---|---|---|
-| `sm_ban <target> <time> [reason]` | a player on the server, by SteamID | `admin.ban` |
+| `ban <target> <time> [reason]` | a player on the server, by SteamID | `admin.ban` |
 | `sm_banip <target\|ip> <time> [reason]` | an address: a player's, or one typed in | `admin.ban` |
-| `sm_addban <steamid> <time> [reason]` | somebody who need not be on the server; any SteamID form | `admin.ban` |
-| `sm_unban <steamid\|ip>` | lift every active ban of it | `admin.unban` |
-| `sm_baninfo <steamid\|ip>` | the last 10 bans of it, active or not, in the console | `admin.ban` |
+| `addban <steamid> <time> [reason]` | somebody who need not be on the server; any SteamID form | `admin.ban` |
+| `unban <steamid\|ip>` | lift every active ban of it | `admin.unban` |
+| `baninfo <steamid\|ip>` | the last 10 bans of it, active or not, in the console | `admin.ban` |
 
-The time is minutes, or `30m`, `2h`, `1d`, `1w`; `0` bans for good, which takes `admin.ban.permanent` as well (the server console may). Targeting and immunity are the core's; `sm_addban` checks immunity by SteamID, so nobody bans an admin above them.
+The time is minutes, or `30m`, `2h`, `1d`, `1w`; `0` bans for good, which takes `admin.ban.permanent` as well (the server console may). Targeting and immunity are the core's; `addban` checks immunity by SteamID, so nobody bans an admin above them.
 
-`sm_ban` bans the SteamID only and `sm_banip` the address only, as in SourceMod: an address can be shared (a LAN, a café).
+`ban` bans the SteamID only and `sm_banip` the address only, as in SourceMod: an address can be shared (a LAN, a café).
 
 ## How the check works
 
@@ -46,7 +46,7 @@ The active bans are kept in memory, read from the database at the start, on ever
 
 A banned player finds the reason in their console; CS2 shows a kicked or refused player its own text.
 
-An unban marks the row (`removed`, `removed_by`) instead of deleting it, so `sm_baninfo` keeps the history. Every ban and unban is logged with the admin's SteamID.
+An unban marks the row (`removed`, `removed_by`) instead of deleting it, so `baninfo` keeps the history. Every ban and unban is logged with the admin's SteamID.
 
 ## Build
 

@@ -36,11 +36,11 @@
  * Bans on Source2Mod, in SourcePawn: what SourceMod's basebans does, with the
  * bans in a database instead of banned_user.cfg.
  *
- *   sm_ban <target> <time> [reason]       -> a player in game, by SteamID
+ *   ban <target> <time> [reason]       -> a player in game, by SteamID
  *   sm_banip <target|ip> <time> [reason]  -> by address
- *   sm_addban <steamid> <time> [reason]   -> somebody who is not on the server
- *   sm_unban <steamid|ip>                 -> lifts it (the row stays, marked)
- *   sm_baninfo <steamid|ip>               -> the history of one SteamID or IP
+ *   addban <steamid> <time> [reason]   -> somebody who is not on the server
+ *   unban <steamid|ip>                 -> lifts it (the row stays, marked)
+ *   baninfo <steamid|ip>               -> the history of one SteamID or IP
  *
  * The bans live in the table s2m_bans of a connection from the core's
  * configs/databases.json (SQLite by default, MySQL to share them between
@@ -124,22 +124,46 @@ public void OnPluginStart()
 
 	RegisterConfig();
 
-	Source2ModCommands.RegisterConCommand("sm_ban", Cmd_Ban, PERM_BAN);
-	Source2ModCommands.RegisterConCommand("sm_banip", Cmd_BanIp, PERM_BAN);
-	Source2ModCommands.RegisterConCommand("sm_addban", Cmd_AddBan, PERM_BAN);
-	Source2ModCommands.RegisterConCommand("sm_unban", Cmd_Unban, PERM_UNBAN);
-	Source2ModCommands.RegisterConCommand("sm_baninfo", Cmd_BanInfo, PERM_BAN);
-
-	// Chat: !ban, !banip, ... The engine has banid / banip of its own, but not
-	// these names, so they are ours on the console too.
-	Source2ModCommands.RegisterConCommand("ban", Cmd_Ban, PERM_BAN);
-	Source2ModCommands.RegisterConCommand("addban", Cmd_AddBan, PERM_BAN);
-	Source2ModCommands.RegisterConCommand("unban", Cmd_Unban, PERM_UNBAN);
-	Source2ModCommands.RegisterConCommand("baninfo", Cmd_BanInfo, PERM_BAN);
+	RegisterBanCommand("ban", Cmd_Ban, PERM_BAN);
+	RegisterBanCommand("banip", Cmd_BanIp, PERM_BAN);
+	RegisterBanCommand("addban", Cmd_AddBan, PERM_BAN);
+	RegisterBanCommand("unban", Cmd_Unban, PERM_UNBAN);
+	RegisterBanCommand("baninfo", Cmd_BanInfo, PERM_BAN);
 
 	Source2ModHooks.Hook(HookPoint_ClientConnect, OnClientConnect, false);
 	Source2ModHooks.Hook(HookPoint_ClientConnected, OnClientConnected, true);
 	Source2ModHooks.Hook(HookPoint_ClientPutInServer, OnClientPutInServer, true);
+}
+
+// The bare name, as Source2Mod plugins name their commands ("kick", "!kick").
+// A name the engine (or another plugin) already has is registered as
+// sm_<name> instead: on the console that full name, in chat "!<name>" all the
+// same -- the core takes a chat command without its sm_ prefix (an older core
+// needs "!sm_<name>"). Registering the taken bare name would listen on the
+// engine's own command (its "exec" of every cfg, "+map" at the start). A
+// name of ours from before a hot reload is ours, not taken.
+void RegisterBanCommand(const char[] name, Source2ModChatHandler handler, const char[] permission)
+{
+	if (Source2ModCommands.Exists(name, true) && !IsOwnCommand(name))
+	{
+		char prefixed[64];
+		Source2ModApi.Format(prefixed, sizeof(prefixed), "sm_%s", name);
+		Source2ModCommands.RegisterConCommand(prefixed, handler, permission);
+	}
+	else
+		Source2ModCommands.RegisterConCommand(name, handler, permission);
+}
+
+// Ours from before a hot reload: the core keeps the ConCommand and hands it
+// back; its help text says so ("Registered command: <name>").
+bool IsOwnCommand(const char[] name)
+{
+	char help[128], expected[128];
+	int flags[2];
+	if (!Source2ModCommands.GetInfo(name, help, sizeof(help), flags))
+		return false;
+	Source2ModApi.Format(expected, sizeof(expected), "Registered command: %s", name);
+	return Source2ModUtils.Equal(help, expected);
 }
 
 void RegisterConfig()
@@ -908,7 +932,7 @@ public void Cmd_Ban(Source2ModCommandContext ctx, Source2ModCommandArgs args, bo
 	}
 	CServerSideClient(target).GetName(name, sizeof(name));
 
-	// The SteamID only, as SourceMod's sm_ban: an address can be shared (a
+	// The SteamID only, as SourceMod's ban: an address can be shared (a
 	// LAN, a café), and banning it is sm_banip's.
 	int admin = ctx.GetPlayerSlot().Get();
 	StoreBan(admin, steamId, "", name, minutes, reason);
@@ -1087,7 +1111,7 @@ public void Cmd_Unban(Source2ModCommandContext ctx, Source2ModCommandArgs args, 
 		return;
 	}
 
-	// Out of memory at once; the rows are marked, not deleted (sm_baninfo).
+	// Out of memory at once; the rows are marked, not deleted (baninfo).
 	if (steamId[0] != '\0')
 	{
 		g_SteamBans.Remove(steamId);
