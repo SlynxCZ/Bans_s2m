@@ -1,0 +1,148 @@
+// Bans_s2m: every line the plugin prints. A language of your own goes next to
+// "en" in each phrase (or into translations/<code>/bans.phrases.txt).
+// The targeting errors ("No matching client", ...) are the core's common.phrases.
+"Phrases"
+{
+	"Prefix"
+	{
+		"en"		"[Bans]"
+		"cze"		"[Bany]"
+	}
+	"Anonymous Admin"
+	{
+		"en"		"ADMIN"
+		"cze"		"ADMIN"
+	}
+	"See Console"
+	{
+		"en"		"See your console for the output."
+		"cze"		"Výpis je v konzoli."
+	}
+
+	// ---- what a banned player reads (the reject text, their console) ----
+	"Banned Reason"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"You are banned from this server ({1}): {2}"
+		"cze"		"Na tomto serveru máš ban ({1}): {2}"
+	}
+	"Banned No Reason"
+	{
+		"#format"	"{1:s}"
+		"en"		"You are banned from this server ({1})."
+		"cze"		"Na tomto serveru máš ban ({1})."
+	}
+	"Permanently"
+	{
+		"en"		"permanently"
+		"cze"		"navždy"
+	}
+	"For Duration"
+	{
+		"#format"	"{1:s}"
+		"en"		"for {1}"
+		"cze"		"na {1}"
+	}
+
+	// ---- in everybody's chat: {1} the admin, {2} who, {3} how long, {4} why ----
+	"Activity Banned"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"en"		"{1} banned {2} {3}."
+		"cze"		"{1} zabanoval {2} {3}."
+	}
+	"Activity Banned Reason"
+	{
+		"#format"	"{1:s},{2:s},{3:s},{4:s}"
+		"en"		"{1} banned {2} {3} ({4})."
+		"cze"		"{1} zabanoval {2} {3} ({4})."
+	}
+
+	// ---- command answers ----
+	"Ban Usage"
+	{
+		"en"		"Usage: sm_ban <target> <time> [reason] -- time in minutes, or 30m / 2h / 1d / 1w, 0 for good"
+		"cze"		"Použití: sm_ban <cíl> <čas> [důvod] -- čas v minutách, nebo 30m / 2h / 1d / 1w, 0 navždy"
+	}
+	"BanIp Usage"
+	{
+		"en"		"Usage: sm_banip <target|ip> <time> [reason]"
+		"cze"		"Použití: sm_banip <cíl|ip> <čas> [důvod]"
+	}
+	"AddBan Usage"
+	{
+		"en"		"Usage: sm_addban <steamid> <time> [reason]"
+		"cze"		"Použití: sm_addban <steamid> <čas> [důvod]"
+	}
+	"Unban Usage"
+	{
+		"en"		"Usage: sm_unban <steamid|ip>"
+		"cze"		"Použití: sm_unban <steamid|ip>"
+	}
+	"BanInfo Usage"
+	{
+		"en"		"Usage: sm_baninfo <steamid|ip>"
+		"cze"		"Použití: sm_baninfo <steamid|ip>"
+	}
+	"Bad Time"
+	{
+		"#format"	"{1:s}"
+		"en"		"\"{1}\" is not a time: minutes, or 30m / 2h / 1d / 1w, 0 for good."
+		"cze"		"\"{1}\" není čas: minuty, nebo 30m / 2h / 1d / 1w, 0 navždy."
+	}
+	"No Permanent"
+	{
+		"en"		"A permanent ban needs the admin.ban.permanent permission."
+		"cze"		"Ban navždy potřebuje oprávnění admin.ban.permanent."
+	}
+	"Bad SteamID"
+	{
+		"#format"	"{1:s}"
+		"en"		"\"{1}\" is not a SteamID."
+		"cze"		"\"{1}\" není SteamID."
+	}
+	"Bad Key"
+	{
+		"#format"	"{1:s}"
+		"en"		"\"{1}\" is neither a SteamID nor an IP address."
+		"cze"		"\"{1}\" není SteamID ani IP adresa."
+	}
+	"No SteamID Yet"
+	{
+		"en"		"The player has no SteamID yet (still connecting); try again in a moment, or use sm_banip."
+		"cze"		"Hráč ještě nemá SteamID (připojuje se); zkus to za chvíli, nebo použij sm_banip."
+	}
+	"No Address"
+	{
+		"en"		"The player has no address to ban."
+		"cze"		"Hráč nemá adresu, kterou by šlo zabanovat."
+	}
+	"Database Not Ready"
+	{
+		"en"		"The ban database is not connected (see the server log)."
+		"cze"		"Databáze banů není připojená (viz log serveru)."
+	}
+	"Query Failed"
+	{
+		"en"		"The database query failed (see the server log)."
+		"cze"		"Dotaz do databáze selhal (viz log serveru)."
+	}
+	"Not Banned"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} has no active ban."
+		"cze"		"{1} nemá aktivní ban."
+	}
+	"Unbanned"
+	{
+		"#format"	"{1:s},{2:d}"
+		"en"		"{1} is unbanned ({2} ban(s) lifted)."
+		"cze"		"{1} je odbanován (zrušeno banů: {2})."
+	}
+	"No History"
+	{
+		"#format"	"{1:s}"
+		"en"		"No bans of {1} on record."
+		"cze"		"{1} nemá žádné bany v záznamu."
+	}
+}

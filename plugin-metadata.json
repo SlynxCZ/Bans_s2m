@@ -1,0 +1,8 @@
+{
+    "name": "bans",
+    "display_name": "Bans",
+    "description": "Bans by SteamID and IP with durations and reasons, stored in SQL, checked on connect",
+    "author": "Slynx (˙·٠● S l y n x ●٠·˙)",
+    "url": "https://github.com/SlynxCZ/Bans_s2m",
+    "version": "{{semver}} @ {{github-sha}}"
+}
